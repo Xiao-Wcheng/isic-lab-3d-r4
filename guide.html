@@ -1,0 +1,645 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="mark.svg"><meta name="viewport" content="width=device-width,initial-scale=1"><title>创新结构与智能建造团队 | 人工智能研究空间 R4（含独立老师办公区）</title><style>html{scroll-padding-top:66px} body main nav{position:sticky;top:0;z-index:3;background:#f3f6f7;padding:13px 0;flex-wrap:nowrap;overflow:auto;white-space:nowrap}body main nav a{padding:4px 0}body main figcaption{font-size:1rem}body main .bar button{min-height:44px}body main nav a:first-child{position:sticky;left:0;background:#f3f6f7;padding-right:14px}body main nav a{font-size:0.9375rem}body main .stats b{font-weight:600}body main figcaption strong{font-size:1.125rem}body main a{line-height:1.6}body main .lead{margin-top:20px}body main .pair{gap:14px}body main img{border-radius:4px}body main dialog button{margin-top:12px}body main section{margin-top:30px}body main p{line-height:1.75}@media(max-width:760px){body main .lead{grid-template-columns:1fr}body main .lead>div{order:2}body main .lead>img{order:1;margin-bottom:1rem}body main nav{gap:18px}}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#152f44;font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:1230px;margin:auto;padding:0 40px 72px}a{color:#006f73;text-decoration:none;font-weight:560}a:hover{text-decoration:underline}nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;border-bottom:1px solid #cfdbdf;padding:22px 0;font-size:14px}nav b{margin-right:auto;font-weight:650}nav b:before{content:'';display:inline-block;width:9px;height:9px;background:#0ca89e;margin-right:10px}h1{font-size:clamp(31px,4vw,52px);line-height:1.18;margin:13px 0 16px;letter-spacing:-.04em}h2{font-size:29px;line-height:1.3;margin:10px 0 14px}h3{margin-top:35px}p{color:#456070;margin:10px 0 20px;max-width:78ch}section{margin-top:52px;padding-top:24px;border-top:1px solid #bdcfd6}small{color:#057e79;font-size:12px;font-weight:bold;letter-spacing:.16em;font-family:Avenir,Arial,sans-serif}.lead{display:grid;grid-template-columns:.68fr 1fr;align-items:center;gap:30px;margin-top:28px}.lead img{max-height:620px;object-fit:contain}figure{margin:0;background:white}img{display:block;width:100%;height:auto;cursor:zoom-in}figcaption{font-size:14px;line-height:1.7;padding:15px 20px 20px;color:#4b6470}strong{display:block;color:#112d44;font-size:17px;margin-bottom:3px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}.navy{font-size:15px;display:block;border-left:4px solid #209e98;background:#e2efec;padding:18px 22px;margin-top:24px}.warn{border-color:#e29036;background:#fbefdd;color:#6a4116}.bar{display:flex;align-items:center;gap:6px;margin:18px 0;flex-wrap:wrap}button{appearance:none;cursor:pointer;border:none;border-radius:6px;color:#153548;background:#dfebee;font:inherit;padding:8px 18px}button[aria-pressed="true"]{background:#133652;color:white}button:focus-visible{outline:3px solid #21b8ba}.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}.stats div{border-top:2px solid #168983;padding-top:12px;color:#55707c;font-size:14px}.stats b{display:block;color:#112d44;font:600 27px/1.15 Avenir,Arial;margin-bottom:4px}table{border-collapse:collapse;width:100%;background:white}th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #d9e6ea;white-space:nowrap}th{color:white;background:#19374e;font-size:14px}.scroll{overflow:auto}details{background:white;padding:14px 20px;border-bottom:1px solid #e6edef}summary{cursor:pointer}pre{white-space:pre-wrap;word-break:break-word;font:13px/1.65 Menlo,monospace}dialog{background:#f5f8fa;border:0;max-width:96vw;max-height:96vh;padding:0;overflow:auto}dialog::backdrop{background:#001a2de3}dialog button{position:fixed;right:3vw;top:3vh;background:#112d44;color:#fff}dialog img{max-width:94vw;max-height:94vh;width:auto;height:auto;cursor:zoom-out}dialog img.zoom{max-width:none;max-height:none}footer{margin-top:40px;color:#708591;font-size:13px}[hidden]{display:none!important}@media(max-width:760px){main{padding:0 16px 36px}nav{gap:10px 16px}nav b{width:100%}.pair,.lead{grid-template-columns:1fr}.lead{gap:0}section{margin-top:35px}.stats b{font-size:22px}h2{font-size:24px}th,td{font-size:13px;padding:8px 12px}}@media print{body{background:white}nav,.bar,dialog{display:none}section{break-before:page}figure,.pair{break-inside:avoid}main{padding:0}img{max-height:65vh;object-fit:contain}}
+</style><main><nav><a href="./" style="margin-right:auto">三维模型</a><a href="#teacher">老师办公区</a><a href="#office">研发工位</a><a href="#demo">演示</a><a href="#debug">人员调试</a><a href="#steel">绑扎</a><a href="#tools">展台与工具墙</a><a href="#plan">平面与通行</a><a href="#use">编辑与来源</a></nav>
+<div class="lead"><div><small>R4  /  ROBOTICS &nbsp; + &nbsp; CONSTRUCTION</small><h1>人工智能研究空间（含老师办公区）</h1><p>入口双开门（内开走左扇）前方保留 1.14 × 2.72 米无障碍玄关，进门直通 1.17 米笔直主通道。西南角靠窗最安静处独立规划 8.16 m² 老师办公室，其余 8 个研发工位、演示区、绑扎区与展示拼装区全部零删减保留。</p><div class="stats"><div><b>8.16 m²</b>西南角独立老师办公室</div><div><b>1.40 × 0.70 m</b>老师办公桌（配边柜/接待椅）</div><div><b>1.17 m</b>全程贯通主纵通道</div><div><b>2.10 × 3.10 m</b>旋转 90° 可清场演示区</div></div><a href="#plan">查看带尺寸平面图</a></div><img alt="房间轴测，入口一侧与电视侧墙在本图中剖开" src="room.jpg" width="2304" height="2112" ></div>
+<section id="teacher"><small>09 &nbsp; / &nbsp; FACULTY OFFICE</small><h2>西南角独立老师办公区</h2><p>彻底避开入口人流与设备噪音，独享南向大窗自然采光。内部净面积约 8.16 m²（2.17 × 3.76 米），北侧由两块既有移动屏风与两台朝南开启的文件柜围合，东侧设 45 毫米超薄半透磨砂隔断（高 1.65 米），留出 1.00 米独立入口门洞。</p><figure><img alt="西南角独立老师办公区三维视图" src="teacher.jpg" width="1920" height="1200" loading="lazy"><figcaption><strong>背窗面北 · 兼具私密办公与学生指导</strong>1.40 × 0.70 米橡木纹办公桌配三层活动边柜与走线盒；老师椅背距窗护栏净余 535 毫米（完全避开西南角柱），西侧留 730 毫米进出通道，显示器背对门口保护屏幕隐私，桌前配学生讨论接待椅并距文件柜 930 毫米。</figcaption></figure><div class="navy"><strong>在 Rhino 8 中控制</strong>新增独立图层 09a（办公桌与边柜）、09b（座椅与显示器）与 09c（磨砂隔断屏风与地面界线），可一键显隐或微调，完全不影响原有设备图层。</div></section>
+<section id="debug"><small>02B &nbsp; / &nbsp; COMMISSIONING</small><h2>绑扎机器人调试位</h2><p>第 9 张梯形桌放在钢筋网前方，长边朝向操作人员。电脑屏幕略偏离绑扎头视线，抬眼可看到机械臂。文件柜移入老师办公区后，02B 人员调试区（1800 × 1300 毫米）顺势归入北墙（Y: 7.63 ~ 8.93 m），正对西侧绑扎机，东侧距入口左扇门留足 1.00 米玄关过渡空间。</p><figure><img alt="从主通道进入调试区" src="debug.jpg" width="1920" height="1320" loading="lazy"><figcaption><strong>从主通道进入调试区</strong>蓝色脚印标记站位，人员朝向橙色边界内的绑扎机。地贴用于辨认分区，未计作防护设施。</figcaption></figure><div class="pair"><figure><img alt="人员视角" src="operator.jpg" width="1800" height="1125" loading="lazy"><figcaption><strong>人员视角</strong>按视点高 1530 毫米预览。笔记本显示的是模拟界面，未连接设备。</figcaption></figure><figure><img alt="调试、试验与演示分开" src="zone.jpg" width="1800" height="1125" loading="lazy"><figcaption><strong>调试、试验与演示分开</strong>调试桌复用原图块，长边 1050，短边 470，进深 500，桌高 750 毫米。侧面留出文件柜取物空间。</figcaption></figure></div><div class="navy"><strong>在 Rhino 中查看</strong>已命名视图 18 看调试位，19 看操作人员视角，21 看整个工区。图层 02e 控制地面标识，02f 控制调试桌和笔记本。平面图的人形仅用来说明朝向。</div></section>
+<section id="demo"><small>01 &nbsp; / &nbsp; TEST FIELD</small><h2>移动机器人演示区</h2><p>切换下方两种布置，比较摆放样机和完全清场后的空间。图中蓝框内是可用范围。点击任一图可放大查看。</p>
+<div class="bar"><button aria-pressed="true" data-view="staged">样机展示</button><button aria-pressed="false" data-view="empty">清场后</button></div>
+<div id="staged"><figure><img alt="两台已有设备与三台参考样机" src="staged.jpg" width="2048" height="1320" loading="lazy"><figcaption><strong>两台已有设备与三台参考样机</strong>演示区与进门主通道分开。电视面向演示区，五扇屏风可分别移动。</figcaption></figure></div><div id="empty" hidden><figure><img alt="连续净空 2.10 × 3.10 米（旋转 90° 面积不变）" src="empty.jpg" width="2048" height="1320" loading="lazy"><figcaption><strong>连续净空 2.10 × 3.10 米（旋转 90° 面积不变）</strong>移开五台演示机即可使用。地贴外框 3.30 × 2.30 米，每边宽 100 毫米。</figcaption></figure></div><div class="pair"><figure><img alt="LeKiwi  ·  团队已有" src="kiwi.jpg" width="1320" height="825" loading="lazy"><figcaption><strong>LeKiwi  ·  团队已有</strong>按公开的移动机械臂模型组装，采用收臂状态，三轮落地。</figcaption></figure><figure><img alt="Micro Duck  ·  团队已有" src="duck.jpg" width="1320" height="825" loading="lazy"><figcaption><strong>Micro Duck  ·  团队已有</strong>按 Pollen Robotics 的站姿模型组装。具体硬件版本、外壳配色和实物可能有差异。</figcaption></figure></div><p>参考机型包括 Unitree Go2、TurtleBot3 Burger 和 Waffle Pi。它们供模拟布置，可单独隐藏。样机的摆放展示了不同尺寸设备的占地，不代表适合同时运行。</p></section>
+<section id="steel"><small>02 &nbsp; / &nbsp; REBAR TYING</small><h2>钢筋绑扎工位</h2><p>把场地从约 3.0 × 3.7 米收至 2.6 × 2.6 米，释放约 4.34 平方米。沿用 Rhino 文件实有的 2 米钢筋，双向各 9 根，直径 10 毫米，中心距 250 毫米。中心重复的一根保存在隐藏层 90。</p><figure><img alt="保留原机的 926 个零件" src="tying.jpg" width="1536" height="960" loading="lazy"><figcaption><strong>保留原机的 926 个零件</strong>机器沿原钢筋网的两个方向分别平移两个和一个网格，外壳用暖白色，深蓝区分承力和电控部件，橙色强调关节和提手。</figcaption></figure><div class="pair"><figure><img alt="垫块承托下层钢筋" src="block.jpg" width="1320" height="825" loading="lazy"><figcaption><strong>垫块承托下层钢筋</strong>下层钢筋底距地面 50 毫米。暂按 40 × 40 毫米浅槽垫块排成 5 列 9 行，每块可单独移动。</figcaption></figure><figure><img alt="独立工位边界" src="experiment.jpg" width="1536" height="960" loading="lazy"><figcaption><strong>独立工位边界</strong>橙色标带区分工位和演示区，标带只作视觉分界。</figcaption></figure></div><div class="navy warn"><strong>先复核绑扎头离地距离</strong>在原装配姿态下，绑扎头比下层钢筋底面低约 48.95 毫米。按 50 毫米离地计算，静态余量仅约 1.05 毫米。地面误差或网片挠度都可能消耗这点余量。试机前请实测最低点和全行程，核实垫块支承、承载和隔离条件。该布置没有进行动态碰撞和承载校核。</div></section>
+<section id="tools"><small>03 — 04 &nbsp; / &nbsp; PERCEPTION &amp; ASSEMBLY</small><h2>设备展示和样机装配</h2><p>全室 9 张红色梯形桌。除调试桌外，另外 8 张两两反向拼成 4 组平行四边形。每组长边 1520 毫米、进深 500 毫米。两组前后并排成为一台，进深 1000 毫米，每台有效面积从 0.76 平方米增加至 1.52 平方米。</p><figure><img alt="左侧展示，右侧拼装" src="benches.jpg" width="1800" height="1125" loading="lazy"><figcaption><strong>左侧展示，右侧拼装</strong>斜线为两张梯形桌的拼缝。无人机和头显错开放置，为操作和展示预留连续的空桌面。</figcaption></figure><div class="pair"><figure><img alt="两台共用一面设备墙" src="tooling.jpg" width="1800" height="1125" loading="lazy"><figcaption><strong>两台共用一面设备墙</strong>壁面收纳和标识独立于桌组。每台前后两排可在模型中分开移动。</figcaption></figure><figure><img alt="展示台" src="exhibition.jpg" width="1600" height="1000" loading="lazy"><figcaption><strong>展示台</strong>Matrice 4T 放在靠过道的前排，MR 头显放在后排。各有一块独立的展示垫。</figcaption></figure></div><div class="pair"><figure><img alt="DJI Matrice 4T" src="uav.jpg" width="1320" height="825" loading="lazy"><figcaption><strong>DJI Matrice 4T</strong>采用大疆官方三维文件，去除旋翼扫掠包络，拆桨静展，机身投影在桌内。</figcaption></figure><figure><img alt="MR 头显" src="mr.jpg" width="1320" height="825" loading="lazy"><figcaption><strong>MR 头显</strong>依据现场照片绘制，估算外廓约 203 × 276 × 150 毫米。</figcaption></figure><figure><img alt="SKÅDIS 工具墙" src="tools.jpg" width="1600" height="1000" loading="lazy"><figcaption><strong>SKÅDIS 工具墙</strong>两块洞洞板之间留 16 毫米，板底高 1080 毫米。桌深增加后，常用件可放在前排装配垫上，取用墙上工具时可移开前排桌组。</figcaption></figure><figure id="rm65"><img alt="睿尔曼 RM65-6F" src="arm.jpg" width="1600" height="1000" loading="lazy"><figcaption><strong>睿尔曼 RM65-6F</strong>原厂 STEP 转为着色网格。底座完整落在后排单张桌上，未跨拼缝。前排装配垫为 770 × 430 毫米。</figcaption></figure></div><div class="navy warn"><strong>教学臂按静态姿态陈列</strong>当前姿态下，机械臂与工具墙最突出部位沿墙面法向间隔约 240 毫米。该数值只反映目前摆姿。模型未校核桌板强度、底座锚固、机械臂全行程及人员防护。安装前须结合实际台架、末端工具和运行轨迹复核。</div><h3 id="board">工具墙标准件清单</h3><p>尺寸单位为毫米。货号可查看宜家产品页，淘宝搜索可用于比价。也可在 <a rel="noreferrer" target="_blank" href="https://ikea.tmall.com/">宜家天猫旗舰店</a> 按货号查找。<a rel="noreferrer" target="_blank" href="https://www.ikea.cn/cn/zh/customer-service/privacy-policy/">宜家中国渠道说明</a>。未核实淘宝各单品实时库存。实际安装另按墙体、挂件与工具重量复核固定方式。</p><div class="scroll"><table><thead><tr><th>斯考迪斯系列</th><th>货号</th><th>规格</th><th>用量</th><th>选购</th></tr></thead><tbody><tr><td>洞洞板</td><td><a rel="noreferrer" target="_blank" href="https://www.ikea.cn/cn/zh/p/90321619/">903.216.19</a></td><td>760 × 560</td><td>2 块</td><td><a rel="noreferrer" target="_blank" href="https://s.taobao.com/search?q=%E5%AE%9C%E5%AE%B6%20%E6%96%AF%E8%80%83%E8%BF%AA%E6%96%AF%20%E6%B4%9E%E6%B4%9E%E6%9D%BF%2090321619">淘宝搜索</a></td></tr><tr><td>搁板</td><td><a rel="noreferrer" target="_blank" href="https://www.ikea.cn/cn/zh/p/skadis-si-kao-di-si-ge-ban-bai-se-60320800/">603.208.00</a></td><td>280 × 90 × 30</td><td>2 块</td><td><a rel="noreferrer" target="_blank" href="https://s.taobao.com/search?q=%E5%AE%9C%E5%AE%B6%20%E6%96%AF%E8%80%83%E8%BF%AA%E6%96%AF%20%E6%90%81%E6%9D%BF%2060320800">淘宝搜索</a></td></tr><tr><td>挂钩</td><td><a rel="noreferrer" target="_blank" href="https://www.ikea.cn/cn/zh/p/skadis-si-kao-di-si-gua-gou-bai-se-30321617/">303.216.17</a></td><td>深 25，高 60</td><td>3 包，共 15 个</td><td><a rel="noreferrer" target="_blank" href="https://s.taobao.com/search?q=%E5%AE%9C%E5%AE%B6%20%E6%96%AF%E8%80%83%E8%BF%AA%E6%96%AF%20%E6%8C%82%E9%92%A9%2030321617">淘宝搜索</a></td></tr><tr><td>附盖容器</td><td><a rel="noreferrer" target="_blank" href="https://www.ikea.cn/cn/en/p/skadis-container-with-lid-white-40335911/">403.359.11</a></td><td>70 × 85 × 80</td><td>3 包，共 9 个</td><td><a rel="noreferrer" target="_blank" href="https://s.taobao.com/search?q=%E5%AE%9C%E5%AE%B6%20%E6%96%AF%E8%80%83%E8%BF%AA%E6%96%AF%20%E9%99%84%E7%9B%96%E5%AE%B9%E5%99%A8%2040335911">淘宝搜索</a></td></tr><tr><td>盛具</td><td><a rel="noreferrer" target="_blank" href="https://www.ikea.cn/cn/zh/p/skadis-si-kao-di-si-sheng-ju-bai-se-40320797/">403.207.97</a></td><td>75 × 90 × 80</td><td>3 个</td><td><a rel="noreferrer" target="_blank" href="https://s.taobao.com/search?q=%E5%AE%9C%E5%AE%B6%20%E6%96%AF%E8%80%83%E8%BF%AA%E6%96%AF%20%E7%9B%9B%E5%85%B7%2040320797">淘宝搜索</a></td></tr></tbody></table></div></section>
+<section id="plan"><small>05 — 07 &nbsp; / &nbsp; FLOOR PLAN</small><h2>平面、通行与研发工位</h2><p>图上方为 1.40 米内开双开门（日常走左扇），入口前方保留 1140 × 2720 毫米无障碍玄关（即便双扇全开 90° 距展示台仍余 500 毫米）。主纵通道全程净宽 1170 毫米；研发区改为双列竖排四桌八席，全部退离窗护栏并避开角柱，东排北口留 700 毫米、北横通道 730 毫米，全员零死角通行。</p><img alt="实验室平面图及净距" src="plan.png" width="4280" height="3320" ><div class="pair"><figure id="office"><img alt="从门口向室内看" src="door.jpg" width="1800" height="1130" loading="lazy"><figcaption><strong>从门口向室内看</strong>入口玄关彻底打开，主纵通道笔直贯通至南侧研发区与西南角老师独立办公区。</figcaption></figure><figure><img alt="四桌八席" src="office.jpg" width="1536" height="960" loading="lazy"><figcaption><strong>双列四桌八席</strong>四张长方桌旋转 90° 组成双列竖排工位（每列两桌齐平），西椅道 800 毫米、中间双椅道 1320 毫米、东椅道 750 毫米，兼顾采光与高效协作。</figcaption></figure></div></section>
+<section id="use"><small>RHINO 8 &nbsp; / &nbsp; MODEL NOTES</small><h2>继续调整布局</h2><p>打开 Room_whole_AI_Lab_R4_SouthWestTeacher.3dm，使用“已命名视图”切换机位。00 为鸟瞰，01 为入口，07 为平面，10 为团队设备，13 和 14 可近看 LeKiwi 和 Micro Duck。15 看设备墙，17 看 RM65-6F，18、19 和 21 看调试区，20 查看桌面拼法。22 保留原文件透视机位。位置单位为毫米。</p>
+<div class="navy"><strong>清场与替换</strong>关闭图层“01a 演示样机”可一次隐藏五台机器人。只想保留现有设备时，关闭其下的“扩展示例”即可。选择任一图块后用 Rhino 移动、旋转或操作轴调整。4 对梯形桌与各自台面上的设备分别成组，调试桌与电脑另成一组。整组可移动或旋转。单张桌子仍是独立图块，使用 Ungroup 解组后即可分别调整。</div>
+<p>绑扎机和钢筋网为独立图块，移动整区时请同时选择 02a 至 02d。建筑和原始图块保留原文件结构，内部几何所在的“图层 01”须保持开启。模型沿用你保存时的入口墙和入口门隐藏设置，查看完整房间可用 Show 命令恢复。预览按各视角显示墙体，轴测图剖开了两面墙。各图来自模型静态渲染，灯光与材质显示随软件设置而变化。</p>
+<h3>模型来源与许可</h3><a rel="noreferrer" target="_blank" href="https://github.com/SIGRobotics-UIUC/LeKiwi">LeKiwi</a> &nbsp; <a rel="noreferrer" target="_blank" href="https://github.com/pollen-robotics/microduck_rl">Micro Duck</a> &nbsp; <a rel="noreferrer" target="_blank" href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2_description">Go2</a> &nbsp; <a rel="noreferrer" target="_blank" href="https://github.com/ROBOTIS-GIT/turtlebot3">TurtleBot3</a> &nbsp; <a rel="noreferrer" target="_blank" href="https://github.com/RealManRobot/rm_models/blob/main/RM65/robot_model/RM65-6F_robot_model.STEP">RealMan RM65-6F</a> &nbsp; <a rel="noreferrer" target="_blank" href="https://kenney.nl/assets/furniture-kit">Kenney 调试电脑</a> &nbsp; <a rel="noreferrer" target="_blank" href="https://enterprise.dji.com/matrice-4-series/downloads">Matrice 4T</a> &nbsp; <p>Micro Duck 的原网格来自 © Pollen Robotics。转换、减面和装配后的该组件按 <a rel="noreferrer" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 提供，仅限非商业使用，分享改编须署名并沿用同一许可。各模型的来源、改动和许可分别列于下方，另存于 3DM 文档用户文字中。</p><details><summary>LeKiwi</summary><pre>LeKiwi | 移动机械臂
+
+来源为 SIGRobotics-UIUC 的 LeKiwi 官方仓库。项目作者为 Pepijn Kooijmans、Manav Chandaka、Bhargav Chandaka、Gloria Wang 和 Advait Patel。CAD 设计由 Manav Chandaka、Bhargav Chandaka 和 Pepijn Kooijmans 完成。
+https://github.com/SIGRobotics-UIUC/LeKiwi
+
+本次使用的版本为 efa608d7ee5a495a4803b1d28cd0c955b4f1e033。
+https://github.com/SIGRobotics-UIUC/LeKiwi/tree/efa608d7ee5a495a4803b1d28cd0c955b4f1e033/URDF
+
+采用 Apache License 2.0，原文见随附的 LICENSE.txt。
+https://github.com/SIGRobotics-UIUC/LeKiwi/blob/efa608d7ee5a495a4803b1d28cd0c955b4f1e033/LICENSE.txt
+
+改动说明
+依据 URDF/LeKiwi.urdf 装配 URDF/meshes 目录中的官方网格，采用原始关节零位，按实物照片为各部件配色。模型经网格简化、按部件分组、转换到毫米和整体调平，使三只全向轮落在同一平面。成品是静态外观模型，未添加照片中的软线缆。
+</pre></details><details><summary>Micro Duck</summary><pre>Microduck 双足机器人模型来源及许可
+
+© Pollen Robotics
+https://github.com/pollen-robotics/microduck_rl
+来源版本 5cb94acc14fdaeca0e0e2b20e076b18761db0aaf
+https://github.com/pollen-robotics/microduck_rl/tree/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf/src/mjlab_microduck/robot/microduck/
+
+本次使用的源文件相对路径
+  src/mjlab_microduck/robot/microduck/robot_walk.xml  关节、部件位姿及材质
+  src/mjlab_microduck/robot/microduck/scene.xml       STAND 站立关键帧
+  src/mjlab_microduck/robot/microduck/assets/*.stl    共 39 种可视部件，使用清单见下
+  LICENSE-MODELS.md     原模型授权说明
+  LICENSE               Apache License 2.0
+
+本项目内的 Microduck 机器人采用上述官方模型。为适配室内展示，已将原部件网格简化，按 15 个关节的 STAND 关键帧组装为静立姿态，调整镜头和闪光灯配色，将单位换算为毫米并转换坐标方向。站姿外廓约为宽 142.4、深 122.8、高 272.0 毫米。
+
+本项目的 Microduck 改编模型沿用原三维网格的 CC BY-NC-SA 4.0 许可（署名－非商业性使用－相同方式共享 4.0 国际）。仅限非商业性使用。分享时请保留 Pollen Robotics 的署名、原仓库和许可链接，注明改动，改编模型按相同许可共享。原仓库的 XML 描述文件另依 Apache License 2.0 授权。许可全文及原始声明请见下文和链接。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+https://github.com/pollen-robotics/microduck_rl/blob/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf/LICENSE-MODELS.md
+
+使用的三维部件（相对 src/mjlab_microduck/robot/microduck/assets/）
+  22x16x4_bearing__configuration__22x16x4_sealed.stl
+  ankle_left.stl
+  ankle_right.stl
+  bearing_f6700.stl
+  bottom_head_shell.stl
+  cable_guide.stl
+  eye.stl
+  face_part.stl
+  flash_lens.stl
+  foot_left.stl
+  foot_right.stl
+  hip_l.stl
+  jaw.stl
+  jaw_soft.stl
+  left_shell.stl
+  leg_left.stl
+  leg_right.stl
+  neck.stl
+  neck_pitch.stl
+  np_f550_f570_3200mah.stl
+  power_support.stl
+  prt0001.stl
+  right_shell.stl
+  shaft_sleeve.stl
+  soft_mouth_top.stl
+  sole_left__insert_molding.stl
+  sole_right__insert_molding.stl
+  th_6p_l5_8_w5_8_p2_00_ls4_5_tl.stl
+  top_head_shell.stl
+  trunk_base.stl
+  upper_leg_left.stl
+  upper_leg_right.stl
+  upper_leg_rigidity_plate_left.stl
+  upper_leg_rigidity_plate_right.stl
+  xl330_mg.stl
+  xl330_pg.stl
+  yaw2roll.stl
+  yaw_bearing_surface.stl
+  yaw_roll_motion.stl
+
+# License for the 3D model files
+
+Copyright Pollen Robotics
+
+The 3D model files listed below are licensed under the
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0)**.
+
+- Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+## Files covered
+
+- `src/mjlab_microduck/robot/microduck/assets/*.stl`
+- `src/mjlab_microduck/robot/xl330_test_bench/assets/*.stl`
+
+Everything else in this repository, including the MJCF robot descriptions (`.xml`),
+the export configs (`config_mjcf_*.json`, `config.json`) and the Onshape part
+metadata (`.part`), is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
+
+## Attribution
+
+When you share these files or an adaptation of them (for example decimated or
+converted meshes):
+
+- credit **Pollen Robotics** and link to https://github.com/pollen-robotics/microduck_rl
+- link to the CC BY-NC-SA 4.0 license
+- say that you modified the files, if you did
+- license your adaptation under CC BY-NC-SA 4.0
+
+This is a summary only. The legal code linked above is what applies.
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      &quot;control&quot; means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      &quot;Source&quot; form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      &quot;Object&quot; form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      &quot;Work&quot; shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      &quot;Contribution&quot; shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+      &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this
+      License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets &quot;[]&quot;
+      replaced with your own identifying information. (Don&#x27;t include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same &quot;printed page&quot; as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright 2026 Pollen Robotics
+
+   Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+# License for the 3D model files
+
+Copyright Pollen Robotics
+
+The 3D model files listed below are licensed under the
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0)**.
+
+- Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+## Files covered
+
+- `src/mjlab_microduck/robot/microduck/assets/*.stl`
+- `src/mjlab_microduck/robot/xl330_test_bench/assets/*.stl`
+
+Everything else in this repository, including the MJCF robot descriptions (`.xml`),
+the export configs (`config_mjcf_*.json`, `config.json`) and the Onshape part
+metadata (`.part`), is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
+
+## Attribution
+
+When you share these files or an adaptation of them (for example decimated or
+converted meshes):
+
+- credit **Pollen Robotics** and link to https://github.com/pollen-robotics/microduck_rl
+- link to the CC BY-NC-SA 4.0 license
+- say that you modified the files, if you did
+- license your adaptation under CC BY-NC-SA 4.0
+
+This is a summary only. The legal code linked above is what applies.
+</pre></details><details><summary>Unitree Go2</summary><pre>宇树科技 Unitree Go2 模型来源与许可
+
+几何与关节定义取自 Unitree Robotics 官方 unitree_ros 仓库的 go2_description 模型。
+https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2_description
+https://github.com/unitreerobotics/unitree_ros/blob/master/LICENSE
+
+静立姿态参考 Unitree Robotics 官方 unitree_mujoco 的 Go2 home 关键帧。
+https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2/go2.xml
+
+为室内展示对原网格进行了简化、分材质配色及单位转换，并按关节层级固定为站立姿态。
+以下为原仓库的完整版权声明、许可条件及免责声明。
+
+BSD 3-Clause License
+
+Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (&quot;Unitree Robotics&quot;)
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot;
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre></details><details><summary>TurtleBot3</summary><pre>ROBOTIS TurtleBot3 Burger、Waffle Pi 展示模型
+
+来源为 ROBOTIS-GIT 官方 turtlebot3 仓库中 turtlebot3_description 2.4.1 的可视化网格及关节定义。
+原包作者为 Darby Lim、Pyo、Will Son，依据该包的 package.xml 及仓库 LICENSE 采用 Apache License 2.0。完整许可文本随附于 LICENSE。
+https://github.com/ROBOTIS-GIT/turtlebot3/tree/328f6c97d369e60ee237a49ee5362946e169954b/turtlebot3_description
+https://github.com/ROBOTIS-GIT/turtlebot3/blob/328f6c97d369e60ee237a49ee5362946e169954b/turtlebot3_description/package.xml
+https://github.com/ROBOTIS-GIT/turtlebot3/blob/328f6c97d369e60ee237a49ee5362946e169954b/LICENSE
+https://emanual.robotis.com/docs/en/platform/turtlebot3/features/
+
+装配文件为 urdf/turtlebot3_burger.urdf 与 urdf/turtlebot3_waffle_pi.urdf。
+几何文件包括 meshes/bases/burger_base.stl、meshes/bases/waffle_pi_base.stl、meshes/wheels/left_tire.stl、meshes/wheels/right_tire.stl、meshes/sensors/lds.stl。
+
+本次改动
+依照原始 URDF 关节及可视元素组装网格，改用毫米，正面朝 −Y，双轮轮胎与万向球轮底部位于 Z=0，水平包围框中心为原点。网格经轻量化及分材质上色处理，颜色为展示近似。原 STL 中后万向支撑球为四个共面三角形，按其直径 9.525 mm 重建为球体并与地面相切。
+本模型保留官方可视化几何的外廓。宽、深、高分别约为 Burger 178.2 × 137.55 × 191 mm、Waffle Pi 306.2 × 274.05 × 141 mm。实机选型请参考制造商最新规格。
+
+These presentation meshes were adapted from the ROBOTIS TurtleBot3 description package. Changes include applying URDF transforms, normalizing coordinates and units, simplifying meshes, assigning illustrative materials and replacing the flat caster-ball placeholders with floor-contact spheres.
+</pre></details><details><summary>Apache License 2.0</summary><pre>                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      &quot;control&quot; means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      &quot;Source&quot; form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      &quot;Object&quot; form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      &quot;Work&quot; shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      &quot;Contribution&quot; shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+      &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets &quot;[]&quot;
+      replaced with your own identifying information. (Don&#x27;t include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same &quot;printed page&quot; as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+</pre></details><details><summary>RealMan RM65-6F</summary><pre>睿尔曼 RM65-6F    /    教学用机械臂
+官方模型 RM65-6F_robot_model.STEP，原比例，毫米。按 STEP 原始面色转换为显示网格，关节摆成静态教学姿态，未添加夹具。三处未生成网格的微小平面由源面边界离散补齐，外观网格仅用于布局。
+https://github.com/RealManRobot/rm_models/blob/main/RM65/robot_model/RM65-6F_robot_model.STEP
+https://github.com/RealManRobot/rm_models/tree/main/RM65/urdf/RM65-6F
+https://github.com/RealManRobot/rm_models/blob/main/LICENSE
+
+Copyright 2024 realman-robotics
+
+Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.</pre></details><details><summary>Kenney Laptop</summary><pre>Kenney · Furniture Kit · Laptop  /  CC0 1.0
+https://kenney.nl/assets/furniture-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+GLB 副本 https://github.com/laanlabs/openPlan3D/blob/main/static/models/laptop.glb
+按桌面比例调整显示尺寸和材质，增加键盘和模拟界面。界面数据为图示。</pre></details></section><p>网页版为原场景的轻量展示版本，对几何做了简化，部分细节请以图册为准。<a href="THREE-LICENSE.txt">Three.js 许可</a> · <a href="fflate-LICENSE.txt">fflate 许可</a></p><footer>创新结构与智能建造团队　／　研究空间布局方案　·　仅用于空间布置与静态展示</footer></main>
+<dialog><button aria-label="关闭大图">关闭 ×</button><img alt="放大预览"></dialog>
+<script>
+const dia=document.querySelector('dialog'),big=dia.querySelector('img');
+document.querySelectorAll('main img').forEach(im=>{im.onclick=()=>{big.src=im.src;big.alt=im.alt;big.classList.remove('zoom');dia.showModal()}});
+big.onclick=()=>big.classList.toggle('zoom');dia.querySelector('button').onclick=()=>dia.close();
+dia.onclick=e=>{if(e.target===dia)dia.close()};
+const tabs=document.querySelectorAll('[data-view]');tabs.forEach(b=>b.onclick=()=>tabs.forEach(t=>{t.setAttribute('aria-pressed',t===b);document.getElementById(t.dataset.view).hidden=t!==b}));
+</script></html>
